@@ -1,0 +1,2 @@
+fold,k_bic,n_train,transitions,k1_contexts_seen,k2_contexts_seen,k3_contexts_seen,k1_contexts_possible,k2_contexts_possible,k3_contexts_possible,bic_k1,bic_k2,bic_k3,train,test
+0,2,236,888809,12,132,1452,12,144,1728,3873574.046932836,3810525.169714973,4006378.616007997,hmd_raga,saraga_hindustani

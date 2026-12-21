@@ -1,0 +1,3 @@
+experiment,k1_coverage,k2_coverage,k3_coverage,train_transitions
+E1_hindustani,1.0,0.917,0.766,23175.82389937107
+E2_carnatic,1.0,0.912,0.745,29769.821917808218
