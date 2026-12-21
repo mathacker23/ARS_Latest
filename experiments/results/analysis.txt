@@ -1,0 +1,183 @@
+rate                                0.1    0.3    0.5
+tradition  mask       model                          
+carnatic   burst      k=1         0.283  0.262  0.260
+                      k=1 MM      0.298  0.283  0.280
+                      k=1 MM+NR   0.298  0.283  0.280
+                      k=1 NR      0.283  0.262  0.260
+                      k=2         0.323  0.298  0.292
+                      k=2 MM      0.336  0.318  0.311
+                      k=2 MM+NR   0.336  0.318  0.311
+                      k=2 NR      0.323  0.298  0.292
+                      k=3         0.305  0.285  0.282
+                      k=3 MM      0.324  0.308  0.306
+                      k=3 MM+NR   0.324  0.309  0.306
+                      k=3 NR      0.305  0.285  0.282
+                      unigram     0.165  0.164  0.164
+                      unigram-NA  0.191  0.184  0.183
+           contiguous k=1         0.259  0.180  0.164
+                      k=1 MM      0.276  0.207  0.192
+                      k=1 MM+NR   0.276  0.207  0.192
+                      k=1 NR      0.259  0.180  0.164
+                      k=2         0.300  0.195  0.172
+                      k=2 MM      0.314  0.228  0.204
+                      k=2 MM+NR   0.314  0.228  0.204
+                      k=2 NR      0.300  0.195  0.172
+                      k=3         0.284  0.195  0.173
+                      k=3 MM      0.305  0.227  0.204
+                      k=3 MM+NR   0.306  0.228  0.205
+                      k=3 NR      0.284  0.195  0.173
+                      unigram     0.164  0.165  0.165
+                      unigram-NA  0.182  0.171  0.169
+           uniform    k=1         0.364  0.323  0.286
+                      k=1 MM      0.366  0.332  0.301
+                      k=1 MM+NR   0.366  0.332  0.301
+                      k=1 NR      0.364  0.323  0.286
+                      k=2         0.401  0.358  0.312
+                      k=2 MM      0.403  0.368  0.329
+                      k=2 MM+NR   0.403  0.368  0.329
+                      k=2 NR      0.401  0.358  0.312
+                      k=3         0.370  0.337  0.301
+                      k=3 MM      0.372  0.351  0.323
+                      k=3 MM+NR   0.373  0.352  0.324
+                      k=3 NR      0.370  0.337  0.301
+                      unigram     0.163  0.165  0.164
+                      unigram-NA  0.213  0.202  0.192
+hindustani burst      k=1         0.264  0.247  0.244
+                      k=1 MM      0.278  0.264  0.260
+                      k=1 MM+NR   0.278  0.264  0.260
+                      k=1 NR      0.264  0.247  0.244
+                      k=2         0.274  0.255  0.252
+                      k=2 MM      0.291  0.276  0.272
+                      k=2 MM+NR   0.291  0.276  0.272
+                      k=2 NR      0.274  0.255  0.252
+                      k=3         0.252  0.240  0.237
+                      k=3 MM      0.271  0.262  0.262
+                      k=3 MM+NR   0.271  0.263  0.263
+                      k=3 NR      0.252  0.240  0.237
+                      unigram     0.144  0.142  0.141
+                      unigram-NA  0.166  0.160  0.159
+           contiguous k=1         0.239  0.166  0.148
+                      k=1 MM      0.257  0.188  0.168
+                      k=1 MM+NR   0.257  0.188  0.168
+                      k=1 NR      0.239  0.166  0.148
+                      k=2         0.257  0.170  0.153
+                      k=2 MM      0.268  0.194  0.173
+                      k=2 MM+NR   0.268  0.194  0.173
+                      k=2 NR      0.257  0.170  0.153
+                      k=3         0.237  0.167  0.146
+                      k=3 MM      0.256  0.190  0.171
+                      k=3 MM+NR   0.256  0.192  0.172
+                      k=3 NR      0.237  0.167  0.146
+                      unigram     0.140  0.142  0.140
+                      unigram-NA  0.157  0.147  0.144
+           uniform    k=1         0.357  0.315  0.271
+                      k=1 MM      0.357  0.321  0.285
+                      k=1 MM+NR   0.357  0.321  0.285
+                      k=1 NR      0.357  0.315  0.271
+                      k=2         0.368  0.321  0.279
+                      k=2 MM      0.369  0.331  0.296
+                      k=2 MM+NR   0.369  0.331  0.296
+                      k=2 NR      0.368  0.321  0.279
+                      k=3         0.324  0.293  0.261
+                      k=3 MM      0.328  0.306  0.283
+                      k=3 MM+NR   0.329  0.307  0.284
+                      k=3 NR      0.324  0.293  0.262
+                      unigram     0.142  0.141  0.142
+                      unigram-NA  0.190  0.176  0.168
+hindustani reproduction: max |diff| over 36 cells = 0.0
+carnatic reproduction: max |diff| over 36 cells = 9.328358208965382e-06
+ tradition    mask  rate                 comp   diff              ci  singers_better      p  p_holm
+  carnatic uniform   0.1         k=2 NR - k=2 0.0001  [0.000, 0.000]          0.0127 0.3173  0.3427
+  carnatic uniform   0.1         k=3 NR - k=3 0.0006  [0.000, 0.001]          0.1392 0.0033  0.0167
+  carnatic uniform   0.1         k=2 MM - k=2 0.0016  [0.000, 0.003]          0.4684 0.1470  0.3427
+  carnatic uniform   0.1   k=2 MM+NR - k=2 NR 0.0018  [0.000, 0.003]          0.4810 0.0904  0.3427
+  carnatic uniform   0.1      k=2 MM+NR - k=2 0.0018  [0.000, 0.003]          0.4810 0.0857  0.3427
+  carnatic uniform   0.1 unigram-NA - unigram 0.0491  [0.046, 0.052]          0.9367 0.0000  0.0000
+  carnatic uniform   0.1  k=2 NR - unigram-NA 0.1887  [0.176, 0.202]          0.9747 0.0000  0.0000
+  carnatic uniform   0.1      k=2 NR - k=1 NR 0.0370  [0.031, 0.043]          0.8354 0.0000  0.0000
+  carnatic uniform   0.1      k=2 NR - k=3 NR 0.0310  [0.026, 0.036]          0.8608 0.0000  0.0000
+  carnatic uniform   0.3         k=2 NR - k=2 0.0000  [0.000, 0.000]          0.0127 0.3173  0.3173
+  carnatic uniform   0.3         k=3 NR - k=3 0.0002  [0.000, 0.000]          0.1772 0.0176  0.0351
+  carnatic uniform   0.3         k=2 MM - k=2 0.0094  [0.008, 0.011]          0.8734 0.0000  0.0000
+  carnatic uniform   0.3   k=2 MM+NR - k=2 NR 0.0096  [0.008, 0.011]          0.8734 0.0000  0.0000
+  carnatic uniform   0.3      k=2 MM+NR - k=2 0.0096  [0.008, 0.011]          0.8734 0.0000  0.0000
+  carnatic uniform   0.3 unigram-NA - unigram 0.0369  [0.035, 0.039]          0.9620 0.0000  0.0000
+  carnatic uniform   0.3  k=2 NR - unigram-NA 0.1564  [0.148, 0.165]          0.9873 0.0000  0.0000
+  carnatic uniform   0.3      k=2 NR - k=1 NR 0.0349  [0.030, 0.039]          0.8228 0.0000  0.0000
+  carnatic uniform   0.3      k=2 NR - k=3 NR 0.0211  [0.018, 0.024]          0.8354 0.0000  0.0000
+  carnatic uniform   0.5         k=2 NR - k=2 0.0000  [0.000, 0.000]          0.0000 1.0000  1.0000
+  carnatic uniform   0.5         k=3 NR - k=3 0.0000  [0.000, 0.000]          0.1013 0.0151  0.0301
+  carnatic uniform   0.5         k=2 MM - k=2 0.0164  [0.015, 0.018]          0.8608 0.0000  0.0000
+  carnatic uniform   0.5   k=2 MM+NR - k=2 NR 0.0165  [0.015, 0.018]          0.8987 0.0000  0.0000
+  carnatic uniform   0.5      k=2 MM+NR - k=2 0.0165  [0.015, 0.018]          0.8987 0.0000  0.0000
+  carnatic uniform   0.5 unigram-NA - unigram 0.0283  [0.026, 0.030]          0.9620 0.0000  0.0000
+  carnatic uniform   0.5  k=2 NR - unigram-NA 0.1200  [0.112, 0.129]          0.9873 0.0000  0.0000
+  carnatic uniform   0.5      k=2 NR - k=1 NR 0.0264  [0.023, 0.029]          0.8481 0.0000  0.0000
+  carnatic uniform   0.5      k=2 NR - k=3 NR 0.0109  [0.009, 0.013]          0.8354 0.0000  0.0000
+hindustani uniform   0.1         k=2 NR - k=2 0.0000  [0.000, 0.000]          0.0000 1.0000  1.0000
+hindustani uniform   0.1         k=3 NR - k=3 0.0003  [0.000, 0.001]          0.0526 0.1088  0.5440
+hindustani uniform   0.1         k=2 MM - k=2 0.0008 [-0.001, 0.003]          0.4737 0.6759  1.0000
+hindustani uniform   0.1   k=2 MM+NR - k=2 NR 0.0009 [-0.001, 0.003]          0.4737 0.6682  1.0000
+hindustani uniform   0.1      k=2 MM+NR - k=2 0.0009 [-0.001, 0.003]          0.4737 0.6682  1.0000
+hindustani uniform   0.1 unigram-NA - unigram 0.0484  [0.043, 0.054]          0.9298 0.0000  0.0000
+hindustani uniform   0.1  k=2 NR - unigram-NA 0.1780  [0.163, 0.194]          0.9825 0.0000  0.0000
+hindustani uniform   0.1      k=2 NR - k=1 NR 0.0114  [0.002, 0.020]          0.6842 0.0052  0.0312
+hindustani uniform   0.1      k=2 NR - k=3 NR 0.0440  [0.036, 0.052]          0.8421 0.0000  0.0000
+hindustani uniform   0.3         k=2 NR - k=2 0.0000  [0.000, 0.000]          0.0000 1.0000  1.0000
+hindustani uniform   0.3         k=3 NR - k=3 0.0002  [0.000, 0.000]          0.2105 0.0354  0.0708
+hindustani uniform   0.3         k=2 MM - k=2 0.0098  [0.008, 0.012]          0.8246 0.0000  0.0000
+hindustani uniform   0.3   k=2 MM+NR - k=2 NR 0.0097  [0.008, 0.012]          0.8246 0.0000  0.0000
+hindustani uniform   0.3      k=2 MM+NR - k=2 0.0097  [0.008, 0.012]          0.8246 0.0000  0.0000
+hindustani uniform   0.3 unigram-NA - unigram 0.0351  [0.031, 0.039]          1.0000 0.0000  0.0000
+hindustani uniform   0.3  k=2 NR - unigram-NA 0.1454  [0.133, 0.158]          1.0000 0.0000  0.0000
+hindustani uniform   0.3      k=2 NR - k=1 NR 0.0065  [0.000, 0.013]          0.6316 0.0131  0.0394
+hindustani uniform   0.3      k=2 NR - k=3 NR 0.0281  [0.024, 0.032]          0.9298 0.0000  0.0000
+hindustani uniform   0.5         k=2 NR - k=2 0.0000  [0.000, 0.000]          0.0000 1.0000  1.0000
+hindustani uniform   0.5         k=3 NR - k=3 0.0000 [-0.000, 0.000]          0.0877 0.2489  0.4977
+hindustani uniform   0.5         k=2 MM - k=2 0.0166  [0.013, 0.020]          0.8947 0.0000  0.0000
+hindustani uniform   0.5   k=2 MM+NR - k=2 NR 0.0168  [0.013, 0.020]          0.8947 0.0000  0.0000
+hindustani uniform   0.5      k=2 MM+NR - k=2 0.0168  [0.013, 0.020]          0.8947 0.0000  0.0000
+hindustani uniform   0.5 unigram-NA - unigram 0.0258  [0.023, 0.029]          0.9649 0.0000  0.0000
+hindustani uniform   0.5  k=2 NR - unigram-NA 0.1114  [0.099, 0.124]          0.9825 0.0000  0.0000
+hindustani uniform   0.5      k=2 NR - k=1 NR 0.0076  [0.004, 0.011]          0.6842 0.0061  0.0184
+hindustani uniform   0.5      k=2 NR - k=3 NR 0.0176  [0.013, 0.022]          0.8421 0.0000  0.0000
+ tradition       mask  rate               comp   diff             ci  singers_better      p  p_holm
+  carnatic      burst   0.1       k=2 MM - k=2 0.0132 [0.009, 0.017]          0.7468 0.0000  0.0000
+  carnatic      burst   0.1 k=2 MM+NR - k=2 NR 0.0132 [0.010, 0.017]          0.7468 0.0000  0.0000
+  carnatic      burst   0.1    k=2 MM+NR - k=2 0.0132 [0.010, 0.017]          0.7468 0.0000  0.0000
+  carnatic      burst   0.3       k=2 MM - k=2 0.0206 [0.019, 0.023]          0.9367 0.0000  0.0000
+  carnatic      burst   0.3 k=2 MM+NR - k=2 NR 0.0208 [0.019, 0.023]          0.9367 0.0000  0.0000
+  carnatic      burst   0.3    k=2 MM+NR - k=2 0.0208 [0.019, 0.023]          0.9367 0.0000  0.0000
+  carnatic      burst   0.5       k=2 MM - k=2 0.0192 [0.017, 0.022]          0.9494 0.0000  0.0000
+  carnatic      burst   0.5 k=2 MM+NR - k=2 NR 0.0193 [0.017, 0.022]          0.9367 0.0000  0.0000
+  carnatic      burst   0.5    k=2 MM+NR - k=2 0.0193 [0.017, 0.022]          0.9367 0.0000  0.0000
+  carnatic contiguous   0.1       k=2 MM - k=2 0.0141 [0.011, 0.018]          0.7722 0.0000  0.0000
+  carnatic contiguous   0.1 k=2 MM+NR - k=2 NR 0.0142 [0.011, 0.018]          0.7722 0.0000  0.0000
+  carnatic contiguous   0.1    k=2 MM+NR - k=2 0.0142 [0.011, 0.018]          0.7722 0.0000  0.0000
+  carnatic contiguous   0.3       k=2 MM - k=2 0.0336 [0.029, 0.038]          0.8354 0.0000  0.0000
+  carnatic contiguous   0.3 k=2 MM+NR - k=2 NR 0.0338 [0.029, 0.038]          0.8354 0.0000  0.0000
+  carnatic contiguous   0.3    k=2 MM+NR - k=2 0.0338 [0.029, 0.038]          0.8354 0.0000  0.0000
+  carnatic contiguous   0.5       k=2 MM - k=2 0.0327 [0.029, 0.037]          0.8608 0.0000  0.0000
+  carnatic contiguous   0.5 k=2 MM+NR - k=2 NR 0.0329 [0.029, 0.037]          0.8608 0.0000  0.0000
+  carnatic contiguous   0.5    k=2 MM+NR - k=2 0.0329 [0.028, 0.037]          0.8608 0.0000  0.0000
+hindustani      burst   0.1       k=2 MM - k=2 0.0166 [0.011, 0.022]          0.7018 0.0000  0.0002
+hindustani      burst   0.1 k=2 MM+NR - k=2 NR 0.0166 [0.011, 0.022]          0.7018 0.0000  0.0002
+hindustani      burst   0.1    k=2 MM+NR - k=2 0.0166 [0.011, 0.022]          0.7018 0.0000  0.0002
+hindustani      burst   0.3       k=2 MM - k=2 0.0209 [0.018, 0.024]          0.8596 0.0000  0.0000
+hindustani      burst   0.3 k=2 MM+NR - k=2 NR 0.0211 [0.018, 0.024]          0.8596 0.0000  0.0000
+hindustani      burst   0.3    k=2 MM+NR - k=2 0.0211 [0.018, 0.024]          0.8596 0.0000  0.0000
+hindustani      burst   0.5       k=2 MM - k=2 0.0205 [0.017, 0.023]          0.8421 0.0000  0.0000
+hindustani      burst   0.5 k=2 MM+NR - k=2 NR 0.0204 [0.017, 0.023]          0.8421 0.0000  0.0000
+hindustani      burst   0.5    k=2 MM+NR - k=2 0.0204 [0.017, 0.024]          0.8421 0.0000  0.0000
+hindustani contiguous   0.1       k=2 MM - k=2 0.0111 [0.006, 0.018]          0.5965 0.0042  0.0166
+hindustani contiguous   0.1 k=2 MM+NR - k=2 NR 0.0115 [0.006, 0.018]          0.6316 0.0028  0.0166
+hindustani contiguous   0.1    k=2 MM+NR - k=2 0.0115 [0.006, 0.018]          0.6316 0.0028  0.0166
+hindustani contiguous   0.3       k=2 MM - k=2 0.0240 [0.018, 0.029]          0.7895 0.0000  0.0000
+hindustani contiguous   0.3 k=2 MM+NR - k=2 NR 0.0242 [0.018, 0.031]          0.7895 0.0000  0.0000
+hindustani contiguous   0.3    k=2 MM+NR - k=2 0.0242 [0.018, 0.030]          0.7895 0.0000  0.0000
+hindustani contiguous   0.5       k=2 MM - k=2 0.0203 [0.015, 0.025]          0.7193 0.0000  0.0002
+hindustani contiguous   0.5 k=2 MM+NR - k=2 NR 0.0202 [0.015, 0.025]          0.7193 0.0000  0.0002
+hindustani contiguous   0.5    k=2 MM+NR - k=2 0.0202 [0.016, 0.025]          0.7193 0.0000  0.0002
+infeasible decodes: 0
+carnatic BIC original: {1: 214, 2: 5}  corrected (MLE, common set, d_eff): {1: 209, 2: 10}  models: 219
+hindustani BIC original: {1: 159}  corrected (MLE, common set, d_eff): {1: 159}  models: 159

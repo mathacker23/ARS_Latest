@@ -1,0 +1,85 @@
+tradition,mask,model,0.1,0.3,0.5
+carnatic,burst,k=1,0.283,0.262,0.26
+carnatic,burst,k=1 MM,0.298,0.283,0.28
+carnatic,burst,k=1 MM+NR,0.298,0.283,0.28
+carnatic,burst,k=1 NR,0.283,0.262,0.26
+carnatic,burst,k=2,0.323,0.298,0.292
+carnatic,burst,k=2 MM,0.336,0.318,0.311
+carnatic,burst,k=2 MM+NR,0.336,0.318,0.311
+carnatic,burst,k=2 NR,0.323,0.298,0.292
+carnatic,burst,k=3,0.305,0.285,0.282
+carnatic,burst,k=3 MM,0.324,0.308,0.306
+carnatic,burst,k=3 MM+NR,0.324,0.309,0.306
+carnatic,burst,k=3 NR,0.305,0.285,0.282
+carnatic,burst,unigram,0.165,0.164,0.164
+carnatic,burst,unigram-NA,0.191,0.184,0.183
+carnatic,contiguous,k=1,0.259,0.18,0.164
+carnatic,contiguous,k=1 MM,0.276,0.207,0.192
+carnatic,contiguous,k=1 MM+NR,0.276,0.207,0.192
+carnatic,contiguous,k=1 NR,0.259,0.18,0.164
+carnatic,contiguous,k=2,0.3,0.195,0.172
+carnatic,contiguous,k=2 MM,0.314,0.228,0.204
+carnatic,contiguous,k=2 MM+NR,0.314,0.228,0.204
+carnatic,contiguous,k=2 NR,0.3,0.195,0.172
+carnatic,contiguous,k=3,0.284,0.195,0.173
+carnatic,contiguous,k=3 MM,0.305,0.227,0.204
+carnatic,contiguous,k=3 MM+NR,0.306,0.228,0.205
+carnatic,contiguous,k=3 NR,0.284,0.195,0.173
+carnatic,contiguous,unigram,0.164,0.165,0.165
+carnatic,contiguous,unigram-NA,0.182,0.171,0.169
+carnatic,uniform,k=1,0.364,0.323,0.286
+carnatic,uniform,k=1 MM,0.366,0.332,0.301
+carnatic,uniform,k=1 MM+NR,0.366,0.332,0.301
+carnatic,uniform,k=1 NR,0.364,0.323,0.286
+carnatic,uniform,k=2,0.401,0.358,0.312
+carnatic,uniform,k=2 MM,0.403,0.368,0.329
+carnatic,uniform,k=2 MM+NR,0.403,0.368,0.329
+carnatic,uniform,k=2 NR,0.401,0.358,0.312
+carnatic,uniform,k=3,0.37,0.337,0.301
+carnatic,uniform,k=3 MM,0.372,0.351,0.323
+carnatic,uniform,k=3 MM+NR,0.373,0.352,0.324
+carnatic,uniform,k=3 NR,0.37,0.337,0.301
+carnatic,uniform,unigram,0.163,0.165,0.164
+carnatic,uniform,unigram-NA,0.213,0.202,0.192
+hindustani,burst,k=1,0.264,0.247,0.244
+hindustani,burst,k=1 MM,0.278,0.264,0.26
+hindustani,burst,k=1 MM+NR,0.278,0.264,0.26
+hindustani,burst,k=1 NR,0.264,0.247,0.244
+hindustani,burst,k=2,0.274,0.255,0.252
+hindustani,burst,k=2 MM,0.291,0.276,0.272
+hindustani,burst,k=2 MM+NR,0.291,0.276,0.272
+hindustani,burst,k=2 NR,0.274,0.255,0.252
+hindustani,burst,k=3,0.252,0.24,0.237
+hindustani,burst,k=3 MM,0.271,0.262,0.262
+hindustani,burst,k=3 MM+NR,0.271,0.263,0.263
+hindustani,burst,k=3 NR,0.252,0.24,0.237
+hindustani,burst,unigram,0.144,0.142,0.141
+hindustani,burst,unigram-NA,0.166,0.16,0.159
+hindustani,contiguous,k=1,0.239,0.166,0.148
+hindustani,contiguous,k=1 MM,0.257,0.188,0.168
+hindustani,contiguous,k=1 MM+NR,0.257,0.188,0.168
+hindustani,contiguous,k=1 NR,0.239,0.166,0.148
+hindustani,contiguous,k=2,0.257,0.17,0.153
+hindustani,contiguous,k=2 MM,0.268,0.194,0.173
+hindustani,contiguous,k=2 MM+NR,0.268,0.194,0.173
+hindustani,contiguous,k=2 NR,0.257,0.17,0.153
+hindustani,contiguous,k=3,0.237,0.167,0.146
+hindustani,contiguous,k=3 MM,0.256,0.19,0.171
+hindustani,contiguous,k=3 MM+NR,0.256,0.192,0.172
+hindustani,contiguous,k=3 NR,0.237,0.167,0.146
+hindustani,contiguous,unigram,0.14,0.142,0.14
+hindustani,contiguous,unigram-NA,0.157,0.147,0.144
+hindustani,uniform,k=1,0.357,0.315,0.271
+hindustani,uniform,k=1 MM,0.357,0.321,0.285
+hindustani,uniform,k=1 MM+NR,0.357,0.321,0.285
+hindustani,uniform,k=1 NR,0.357,0.315,0.271
+hindustani,uniform,k=2,0.368,0.321,0.279
+hindustani,uniform,k=2 MM,0.369,0.331,0.296
+hindustani,uniform,k=2 MM+NR,0.369,0.331,0.296
+hindustani,uniform,k=2 NR,0.368,0.321,0.279
+hindustani,uniform,k=3,0.324,0.293,0.261
+hindustani,uniform,k=3 MM,0.328,0.306,0.283
+hindustani,uniform,k=3 MM+NR,0.329,0.307,0.284
+hindustani,uniform,k=3 NR,0.324,0.293,0.262
+hindustani,uniform,unigram,0.142,0.141,0.142
+hindustani,uniform,unigram-NA,0.19,0.176,0.168
